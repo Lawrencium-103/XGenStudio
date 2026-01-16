@@ -1,0 +1,5 @@
+streamlit
+langgraph
+requests
+python-dotenv
+pydantic
